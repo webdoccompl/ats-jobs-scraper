@@ -1,0 +1,22 @@
+{
+  "type": "company",
+  "company": "Stripe",
+  "companyKey": "greenhouse:stripe",
+  "ats": "greenhouse",
+  "boardUrl": "https://job-boards.greenhouse.io/stripe",
+  "found": true,
+  "openJobs": 752,
+  "matchingJobs": 752,
+  "newJobs": null,
+  "removedJobs": null,
+  "postedLast7Days": 34,
+  "postedLast30Days": 200,
+  "remoteShare": 0.16,
+  "topLocations": [
+    { "name": "Dublin", "jobs": 65 },
+    { "name": "Singapore", "jobs": 50 },
+    { "name": "London", "jobs": 35 },
+    { "name": "Bengaluru", "jobs": 27 },
+    { "name": "Toronto", "jobs": 23 }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "companies": ["greenhouse:stripe", "https://jobs.ashbyhq.com/ramp", "lever:spotify", "figma.com", "notion.so"],
+  "onlyNew": true,
+  "stateKey": "target-accounts",
+  "keywords": ["sales", "account executive", "data"],
+  "output": "jobs-and-summary"
+}

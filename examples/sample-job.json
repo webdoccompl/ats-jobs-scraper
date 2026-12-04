@@ -1,0 +1,20 @@
+{
+  "type": "job",
+  "company": "Ramp",
+  "companyKey": "ashby:ramp",
+  "ats": "ashby",
+  "jobId": "34413f8d-26bf-4bbc-8ade-eb309a0e2245",
+  "title": "Software Engineer, Security, Cloud",
+  "department": "Engineering",
+  "team": "Backend",
+  "location": "New York, NY (HQ) | Remote (Canada) | Remote (US) | Miami, FL",
+  "country": "USA",
+  "remote": true,
+  "workplaceType": "Hybrid",
+  "employmentType": "FullTime",
+  "salary": "$211.4K - $290.6K",
+  "postedAt": "2026-04-07T17:12:35.753Z",
+  "url": "https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245",
+  "isNew": true,
+  "firstSeenAt": "2026-12-04T19:41:00.000Z"
+}

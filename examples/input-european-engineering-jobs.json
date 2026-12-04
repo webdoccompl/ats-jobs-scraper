@@ -1,0 +1,5 @@
+{
+  "companies": ["Celonis", "GitLab", "Grafana Labs", "Adyen", "Wise", "Doctolib", "Spotify", "HelloFresh", "SumUp", "Contentful", "Docplanner", "Mollie", "Monzo", "DeepL", "Personio", "N26", "Miro"],
+  "keywords": ["engineer", "developer"],
+  "output": "jobs-and-summary"
+}

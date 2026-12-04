@@ -1,0 +1,4 @@
+{
+  "companies": ["Stripe", "Ramp", "Plaid", "Brex", "Mercury", "Wise", "Monzo", "Chime", "Robinhood", "Affirm", "Coinbase"],
+  "output": "summary"
+}

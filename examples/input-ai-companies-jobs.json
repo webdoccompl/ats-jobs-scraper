@@ -1,0 +1,5 @@
+{
+  "companies": ["OpenAI", "Anthropic", "Perplexity", "Cohere", "Hugging Face", "Scale AI", "Databricks", "ElevenLabs", "Harvey"],
+  "output": "jobs-and-summary",
+  "includeDescription": false
+}
